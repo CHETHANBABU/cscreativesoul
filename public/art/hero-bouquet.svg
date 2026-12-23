@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f0d7c6"/><stop offset="1" stop-color="#d9b8a6"/></linearGradient>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f9f4e9"/><stop offset="1" stop-color="#d8c8b3"/></linearGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#8f9b72"/><stop offset="1" stop-color="#4f6854"/></linearGradient>
+    <radialGradient id="cream"><stop stop-color="#fff5c8"/><stop offset=".68" stop-color="#eebd66"/><stop offset="1" stop-color="#d88952"/></radialGradient>
+    <radialGradient id="coral"><stop stop-color="#ffe4cf"/><stop offset=".65" stop-color="#df8a77"/><stop offset="1" stop-color="#ac5361"/></radialGradient>
+    <radialGradient id="pink"><stop stop-color="#fff0df"/><stop offset=".65" stop-color="#dc8ba1"/><stop offset="1" stop-color="#a85577"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h900v1100H0z"/>
+  <circle cx="720" cy="170" r="180" fill="#fff1d2" opacity=".27"/>
+  <path d="M450 520c-55 190-80 320-95 520m108-525c45 185 85 310 150 495M440 560c-120 150-195 265-270 405m330-400c130 110 210 235 300 410" fill="none" stroke="#62775a" stroke-width="12" stroke-linecap="round"/>
+  <g fill="url(#leaf)">
+    <path d="M350 700c-110-100-155-30-102 44 31 43 90 18 102-44Z"/><path d="M520 720c112-106 165-30 107 48-32 43-91 15-107-48Z"/>
+    <path d="M258 835c-94-80-143-21-91 45 30 37 81 10 91-45Z"/><path d="M617 860c115-79 148-5 80 54-39 33-84 1-80-54Z"/>
+    <path d="M423 825c-105-81-141-8-74 52 38 34 85 2 74-52Z"/><path d="M468 920c87-86 135-25 85 37-29 36-79 17-85-37Z"/>
+  </g>
+  <g transform="translate(330 300)" fill="url(#cream)">
+    <ellipse rx="34" ry="86" cy="-57"/><ellipse rx="34" ry="86" cy="-57" transform="rotate(60)"/><ellipse rx="34" ry="86" cy="-57" transform="rotate(120)"/>
+    <ellipse rx="34" ry="86" cy="-57" transform="rotate(180)"/><ellipse rx="34" ry="86" cy="-57" transform="rotate(240)"/><ellipse rx="34" ry="86" cy="-57" transform="rotate(300)"/>
+    <circle r="39" fill="#8f5749"/>
+  </g>
+  <g transform="translate(530 330)" fill="url(#pink)">
+    <ellipse rx="36" ry="88" cy="-56"/><ellipse rx="36" ry="88" cy="-56" transform="rotate(60)"/><ellipse rx="36" ry="88" cy="-56" transform="rotate(120)"/>
+    <ellipse rx="36" ry="88" cy="-56" transform="rotate(180)"/><ellipse rx="36" ry="88" cy="-56" transform="rotate(240)"/><ellipse rx="36" ry="88" cy="-56" transform="rotate(300)"/>
+    <circle r="35" fill="#a8674d"/>
+  </g>
+  <g transform="translate(445 195)" fill="url(#coral)">
+    <ellipse rx="33" ry="78" cy="-49"/><ellipse rx="33" ry="78" cy="-49" transform="rotate(60)"/><ellipse rx="33" ry="78" cy="-49" transform="rotate(120)"/>
+    <ellipse rx="33" ry="78" cy="-49" transform="rotate(180)"/><ellipse rx="33" ry="78" cy="-49" transform="rotate(240)"/><ellipse rx="33" ry="78" cy="-49" transform="rotate(300)"/>
+    <circle r="30" fill="#f3c477"/>
+  </g>
+  <g transform="translate(240 440)" fill="url(#pink)" opacity=".92">
+    <ellipse rx="29" ry="70" cy="-44"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(60)"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(120)"/>
+    <ellipse rx="29" ry="70" cy="-44" transform="rotate(180)"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(240)"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(300)"/>
+    <circle r="25" fill="#efc775"/>
+  </g>
+  <g transform="translate(638 462)" fill="url(#cream)" opacity=".95">
+    <ellipse rx="29" ry="70" cy="-44"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(60)"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(120)"/>
+    <ellipse rx="29" ry="70" cy="-44" transform="rotate(180)"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(240)"/><ellipse rx="29" ry="70" cy="-44" transform="rotate(300)"/>
+    <circle r="25" fill="#b87953"/>
+  </g>
+  <path d="m310 760 285 74-96 266-310-81Z" fill="url(#paper)"/>
+  <path d="m405 839 80 18-21 77-80-19Z" fill="#e6a18c"/>
+  <path d="M0 1010c220-92 610 97 900-5v95H0Z" fill="#fbf4e9" opacity=".26"/>
+</svg>

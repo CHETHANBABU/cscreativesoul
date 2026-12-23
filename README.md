@@ -1,6 +1,6 @@
 # CS Creative Soul
 
-A React storefront for handmade bouquets, resin keepsakes, candles, rakhis, and thoughtful gifts.
+A React storefront for handmade pipe cleaner bouquets, resin keepsakes, candles, rakhis, and thoughtful gifts.
 
 ## Run locally
 

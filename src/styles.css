@@ -277,7 +277,7 @@ h1 em, h2 em, .custom-note em, .newsletter h2 em {
 .section-heading--compact { align-items: flex-end; margin-bottom: 25px; }
 .categories__aside { color: var(--muted); font-size: 10px; line-height: 1.7; text-align: right; }
 .categories__aside span { padding-left: 3px; color: var(--orange); font-size: 15px; }
-.category-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+.category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 10px; }
 
 .category-tile {
   position: relative;
